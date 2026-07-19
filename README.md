@@ -33,39 +33,44 @@ useful applications.**
 ---
 
 ## 🌐 Connect With Me
-
 <p align="left">
-
-<a href="https://www.linkedin.com/in/hemalatha-mugesh-66bb45331?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="https://www.linkedin.com/in/hemalatha-mugesh-66bb45331?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:hemamugesh763@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="https://leetcode.com/u/Hemamugesh/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
-
 </p>
+
 
 ---
+## 📫 Reach Me
+
+📧 **hemamugesh763@gmail.com**
 
 # 🛠 Tech Stack
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,c,mysql,git,github,vscode"/>
-
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,c"/>
+</p>
+<p>
+<img src="https://skillicons.dev/icons?i=mysql"/>
+</p>
+<p>
+<img src="https://skillicons.dev/icons?i=tensorflow"/>
 </p>
 
-<p align="center">
-
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
 
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+## 🛠️ Tools 
 
-<img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge"/>
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git" />
+  <img src="https://skillicons.dev/icons?i=github" />
+  <img src="https://skillicons.dev/icons?i=vscode" />
+  <img src="https://skillicons.dev/icons?i=eclipse" />
 </p>
 
 ---
@@ -130,14 +135,6 @@ A cybersecurity project designed to identify insecure public Wi-Fi networks and 
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hemamugesh&theme=tokyo-night"/>
-</p>
-
----
-
-# GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Hemamugesh&theme=tokyonight&no-frame=true&margin-w=10"/>
 </p>
 
 ---
