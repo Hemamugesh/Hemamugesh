@@ -23,8 +23,6 @@
 
 🚀 I enjoy building real-world projects that solve practical problems using technology.
 
-🌱 Currently learning Python, Machine Learning, Deep Learning, SQL, Power BI, Pandas, and NumPy.
-
 🎯 My goal is to become an AI Engineer and contribute to innovative AI solutions that create a positive impact.
 
 - Fun Fact: **I love solving coding challenges and building
@@ -49,29 +47,54 @@ useful applications.**
 
 📧 **hemamugesh763@gmail.com**
 
-# 🛠 Tech Stack
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,c"/>
-</p>
-<p>
-<img src="https://skillicons.dev/icons?i=mysql"/>
-</p>
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow"/>
-</p>
+---
 
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+# 💻 Tech Stack
 
-## 🛠️ Tools 
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git" />
-  <img src="https://skillicons.dev/icons?i=github" />
-  <img src="https://skillicons.dev/icons?i=vscode" />
-  <img src="https://skillicons.dev/icons?i=eclipse" />
-</p>
+### 💻 Programming Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-F89820?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+---
+
+### 📚 Libraries
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+<img src="https://skillicons.dev/icons?i=numpy" />
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+
+---
+
+### 📊 Data Analytics
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+---
+
+### 🗄️ Databases
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+---
+
+### 🛠️ Tools & Technologies
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+---
+
+### 💻 Operating Systems
+
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
 
@@ -114,13 +137,6 @@ A cybersecurity project designed to identify insecure public Wi-Fi networks and 
 
 `Python` `Machine Learning` `Cybersecurity`
 
-# GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Hemamugesh&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hemamugesh&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
 ---
 
 # GitHub Streak
@@ -149,29 +165,14 @@ A cybersecurity project designed to identify insecure public Wi-Fi networks and 
 
 ---
 
-
-# 📚 Currently Learning
-
-- Machine Learning
-- Deep Learning
-- Python for Data Science
-- Pandas & NumPy
-- Power BI
-- SQL
-- Git & GitHub
-- Artificial Intelligence
-
----
-
 # 🎯 Goals for 2026
 
-- 🚀 Become an AI Engineer
 - 🤖 Build real-world AI & Machine Learning projects
 - 💻 Strengthen Data Structures & Algorithms
 - 📜 Earn AI and Data Science certifications
 - 🌟 Contribute to Open Source Projects
 - 💼 Get placed in a top IT company
-- 📈 Build a strong developer portfolio on GitHub
+  
 ---
 
 # Favorite Quote
